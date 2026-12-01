@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // 1. Declare variables using double
+    double celsius, fahrenheit;
+
+    // 2. Prompt user for Celsius input
+    cout << "Computer Programming I - Temperature Converter" << endl;
+    cout << "-----------------------------------------------" << endl;
+    cout << "Enter temperature in Celsius: ";
+    cin >> celsius;
+
+    // 3. Convert to Fahrenheit: (C * 9/5) + 32
+    fahrenheit = (celsius * 9.0 / 5.0) + 32.0;
+
+    // 4. Display the result
+    cout << celsius << " degrees Celsius is equal to " << fahrenheit << " degrees Fahrenheit." << endl;
+
+    return 0;
+}
